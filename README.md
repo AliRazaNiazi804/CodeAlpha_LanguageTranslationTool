@@ -309,15 +309,7 @@ This project is part of the CodeAlpha AI Internship Program.
 
 ---
 
-## 🎓 Certificate of Completion
 
-Upon successful submission of minimum 2-3 tasks, you will receive:
-- ✅ Internship Offer Letter
-- ✅ Completion Certificate (QR Verified)
-- ✅ Unique ID Certificate
-- ✅ Letter of Recommendation
-- ✅ Job Opportunities / Placement Support
-- ✅ Resume Building Support
 
 ---
 
